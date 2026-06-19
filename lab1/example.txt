@@ -1,0 +1,12 @@
+// This is a sample program to test the lexer
+int main() {
+    // Variable declarations
+    int a = 10;
+    float b = 3.14;
+    string name = "John Doe";
+    char grade = 'A';
+    bool flag = true;
+
+    // Return statement
+    return 0;
+}
